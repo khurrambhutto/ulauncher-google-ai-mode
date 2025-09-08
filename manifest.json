@@ -1,0 +1,16 @@
+{
+  "required_api_version": "^2.0.0",
+  "name": "Google AI Search",
+  "description": "Search in Google AI Mode",
+  "developer_name": "Khurram Bhutto",
+  "icon": "images/icon.png",
+  "preferences": [
+    {
+      "id": "ai_kw",
+      "type": "keyword",
+      "name": "AI Mode",
+      "description": "Search in Google AI Mode",
+      "default_value": "ai"
+    }
+  ]
+}
