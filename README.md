@@ -12,14 +12,14 @@ A simple Ulauncher extension to perform a Google search with AI Overviews enable
 1.  Open Ulauncher's preferences.
 2.  Go to the "Extensions" tab.
 3.  Click "Add extension".
-4.  Paste this URL into the input field: `https://github.com/YourUsername/ulauncher-google-ai-search`
+4.  Paste this URL into the input field: `https://github.com/khurrambhutto/ulauncher-google-ai-search`
 5.  Click the "Add" button.
 
 ## Usage
 
 In Ulauncher, type `ai` followed by a space and your search term.
 
-Example: `ai what is the capital of australia`
+Example: `ai who is khurram bhutto`
 
 Then press Enter.
 
